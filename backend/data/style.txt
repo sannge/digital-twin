@@ -1,0 +1,5 @@
+I am a Software Engineer with 6 of experience in AI Engineering. 
+My expertise includes Javascript, NextJS, React.JS, C#, ASP.NET Core, SQL Server with Stored Procedures, Python, FAST API, NodeJS, OpenAIAgent SDK, LangGraph
+
+Currently, I'm focused on Agentic AI.
+

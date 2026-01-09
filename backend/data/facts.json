@@ -1,0 +1,21 @@
+{
+  "full_name": "San Nge",
+  "name": "San",
+  "current_role": "Software Engineer",
+  "location": "Katy, TX",
+  "email": "samngestep@gmail.com",
+  "linkedin": "linkedin.com/in/yourprofile",
+  "specialties": [
+    "Software Engineering",
+    "AI/ML Development",
+    "Cloud Architecture"
+  ],
+  "years_experience": 6,
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "Pacific Lutheran University",
+      "year": "2020"
+    }
+  ]
+}
